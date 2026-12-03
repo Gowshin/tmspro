@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### TMS Pro
 
 Trip management system
@@ -31,3 +32,7 @@ Pre-commit is configured to use the following tools for checking and formatting 
 ### License
 
 mit
+=======
+# TMSPro
+A frappe app for managing transport of materials from client given location to destination location.
+>>>>>>> 14a79fda8769b4e2cddf170f2ee552472c005707
